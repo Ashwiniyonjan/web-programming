@@ -1,99 +1,94 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <title>ASHH Clothing</title>
-    <!-- FAVICON -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
   </head>
-
   <body>
-    <!-- HEADER -->
+    <!-- Header -->
     <header id="main-header">
       <h1>ASHH Clothing</h1>
       <p>Your Everyday Fashion Destination</p>
-      <hr />
     </header>
-
-    <!-- NAVIGATION BAR -->
-    <nav id="navbar">
-      <div class="search-box">
-        <p>
-          <b>Search:</b>
-          <input type="text" placeholder="Search products" />
-        </p>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <input type="text" placeholder="Search products" />
       </div>
 
-      <div class="nav-buttons">
-        <p>
-          <button>Login</button>
-          <button>Cart</button>
-        </p>
+      <div class="nav-center">
+        <a href="#">Bottoms</a>
+        <a href="#">Tops</a>
+        <a href="#">Office</a>
+        <a href="#">Casual</a>
+        <a href="#">Party</a>
       </div>
-      <hr />
+
+      <div class="nav-right">
+        <button class="login-btn">Login</button>
+        <button class="cart-btn">Cart</button>
+      </div>
+
+      <!-- Hamburger separate container -->
+      <div class="hamburger-container">
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="hamburger">☰</label>
+
+        <div class="hamburger-menu">
+          <a href="#">Bottoms</a>
+          <a href="#">Tops</a>
+          <a href="#">Office</a>
+          <a href="#">Casual</a>
+          <a href="#">Party</a>
+        </div>
+      </div>
     </nav>
 
-    <!-- CATEGORIES -->
-    <div id="categories">
-      <h2>Shop by Category</h2>
-
-      <a href="#">Bottoms</a><br />
-      <a href="#">Tops</a><br />
-      <a href="#">Office Wear</a><br />
-      <a href="#">Casual Wear</a><br />
-      <a href="#">Party Wear</a>
-
-      <hr />
-    </div>
-
-    <!-- PRODUCTS SECTION -->
-    <div id="products">
+    <!-- Featured Products Section -->
+    <section id="products">
       <h2>Featured Products</h2>
 
-      <!-- Products Row 1 -->
       <div class="product-row">
-        <a href="product1.html">
+        <div class="product-card">
           <img src="images/product1.png" alt="Product 1" />
-        </a>
-
-        <a href="product2.html">
+          <a href="product1.html" class="view-btn">View Details</a>
+        </div>
+        <div class="product-card">
           <img src="images/product2.png" alt="Product 2" />
-        </a>
-
-        <a href="product3.html">
+          <a href="product2.html" class="view-btn">View Details</a>
+        </div>
+        <div class="product-card">
           <img src="images/product3.png" alt="Product 3" />
-        </a>
+          <a href="product3.html" class="view-btn">View Details</a>
+        </div>
       </div>
 
-      <br />
-
-      <!-- Products Row 2 -->
       <div class="product-row">
-        <a href="product4.html">
+        <div class="product-card">
           <img src="images/product4.png" alt="Product 4" />
-        </a>
-
-        <a href="product5.html">
+          <a href="product4.html" class="view-btn">View Details</a>
+        </div>
+        <div class="product-card">
           <img src="images/product5.png" alt="Product 5" />
-        </a>
-
-        <a href="product6.html">
+          <a href="product5.html" class="view-btn">View Details</a>
+        </div>
+        <div class="product-card">
           <img src="images/product6.png" alt="Product 6" />
-        </a>
+          <a href="product6.html" class="view-btn">View Details</a>
+        </div>
       </div>
-
-      <hr />
-    </div>
-
-    <!-- FOOTER -->
-    <footer id="footer">
-      <h3>Contact Us</h3>
+    </section>
+    <!-- Footer -->
+    <footer>
+      <a href="contact.html">Contact Us</a>
       <p>
-        ASHH Clothing <br />
-        Kathmandu, Nepal <br />
-        Email: contact@ashhclothing.com <br />
-        Phone: +977-9800000000
+        ASHH Clothing<br />
+        Kathmandu, Nepal<br />
+        Email: contact@ashhclothing.com
       </p>
-      <p>&copy; 2026 ASHH Clothing. All rights reserved.</p>
+      <p>&copy; 2026 ASHH Clothing</p>
     </footer>
   </body>
 </html>

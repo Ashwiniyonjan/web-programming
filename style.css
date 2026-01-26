@@ -1,0 +1,281 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgb(199, 187, 209);
+}
+
+/* HEADER */
+#main-header {
+  text-align: center;
+  background-color: #82627e;
+  color: white;
+  padding: 20px;
+}
+
+/* ===NAVBAR===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+/* LEFT: Search box */
+.nav-left input {
+  padding: 6px 10px;
+  width: 200px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* CENTER: navigation links */
+.nav-center {
+  display: flex;
+  flex: 1; /* expand center */
+  justify-content: center;
+  gap: 15px;
+}
+
+.nav-center a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* RIGHT: Login & Cart */
+.nav-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* BUTTON STYLE: same for login & cart */
+.nav-right button {
+  background-color: #82627e;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.nav-right button:hover {
+  background-color: #82627e;
+}
+
+/* HAMBURGER CONTAINER */
+.hamburger-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+
+/* Hide checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon */
+.hamburger {
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+  padding: 2px 6px;
+}
+
+/* VERTICAL DROPDOWN MENU */
+.hamburger-menu {
+  display: none;
+  position: absolute;
+  top: 50px;
+  right: 0;
+  flex-direction: column;
+  width: 70px;
+  background: #fff;
+  border: 1px solid #ccc;
+  z-index: 100;
+}
+
+.hamburger-menu a {
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+  border-bottom: 1px solid #eee;
+}
+
+.hamburger-menu a:hover {
+  background: #f2f2f2;
+}
+
+/* SHOW MENU ON CHECK */
+#menu-toggle:checked + .hamburger ~ .hamburger-menu {
+  display: flex;
+}
+
+/*  MEDIA QUERIES */
+
+@media screen and (min-width: 768px) {
+  .nav-left input {
+    width: 200px;
+  }
+  .nav-center {
+    display: flex;
+  }
+  .nav-right {
+    display: flex;
+  }
+  .hamburger-container {
+    display: flex;
+  }
+}
+/* Small screens <=767px */
+@media screen and (max-width: 767px) {
+  .nav-center {
+    display: none;
+  }
+  .nav-right {
+    display: none;
+  }
+  .hamburger-container {
+    display: flex;
+  }
+  .nav-left input {
+    width: 140px;
+  }
+}
+
+/* Extra small screens <=480px */
+@media screen and (max-width: 480px) {
+  .nav-left input {
+    width: 120px;
+  }
+  .hamburger-menu {
+    width: 150px;
+  }
+}
+
+/* ==================== PRODUCTS ==================== */
+#products {
+  text-align: center;
+  padding: 20px;
+  color: #564646;
+}
+
+/* Each row of products */
+.product-row {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+/* Each product card */
+.product-card {
+  position: relative;
+  flex: 1 1 calc(33.333% - 10px);
+  box-sizing: border-box;
+}
+
+/* Product images fill their container */
+.product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+/* View Details Button */
+.view-btn {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #82627e;
+  color: white;
+  padding: 6px 10px;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background-color: #5a3652;
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+/* Medium screens: 2 products per row */
+@media screen and (max-width: 767px) {
+  .product-card {
+    flex: 1 1 calc(50% - 10px);
+  }
+}
+
+/* Small screens: 1 product per row */
+@media screen and (max-width: 480px) {
+  .product-card {
+    flex: 1 1 100%;
+  }
+}
+
+/* ======CONTACT FOOTER=======  */
+#contact-header {
+  text-align: center;
+  background-color: #82627e;
+  color: white;
+  padding: 20px;
+}
+footer a {
+  color: #170114;
+  text-decoration: none;
+  background-color: #eee;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+#questions {
+  margin: 20px 35px;
+  padding: 10px;
+  border: 1px solid #000;
+  background: #f9f9f9;
+}
+
+#contact-options {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.contact-form,
+.live-chat {
+  border: 1px solid #000;
+  padding: 20px;
+  width: 45%;
+  background: #f1f1f1;
+}
+
+.button {
+  background: #82627e;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+}
+
+/* FOOTER */
+footer {
+  background: #82627e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
