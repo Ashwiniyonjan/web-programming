@@ -29,14 +29,14 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: rgb(199, 187, 209);
   min-height: 100vh;
+  background-color: white;
 }
 
 /* HEADER */
 #main-header {
   text-align: center;
-  background-color: #82627e;
+  background-color: #6b7091;
   color: white;
   padding: 20px;
 }
@@ -65,15 +65,22 @@ body {
 /* navigation links */
 .nav-center {
   display: flex;
-  flex: 1; /* expand center */
+  flex: 1;
   justify-content: center;
   gap: 15px;
 }
 
-.nav-center a {
+.nav-center .btn-link {
   text-decoration: none;
   color: black;
   font-weight: 500;
+  padding: 0;
+}
+
+.nav-center .btn-link:hover,
+.nav-center .btn-link:focus {
+  color: #6b7091;
+  text-decoration: none;
 }
 
 /* Login & Cart */
@@ -84,7 +91,7 @@ body {
 }
 
 .nav-right button {
-  background-color: #82627e;
+  background-color: #6b7091;
   color: white;
   border: none;
   padding: 6px 12px;
@@ -94,7 +101,7 @@ body {
 }
 
 .nav-right button:hover {
-  background-color: #82627e;
+  background-color: #6b7091;
 }
 
 /* HAMBURGER CONTAINER */
@@ -139,6 +146,12 @@ body {
 
 .hamburger-menu a:hover {
   background: #f2f2f2;
+}
+/* Video Section */
+.custom-video {
+  width: 100%;
+  height: 800px;
+  object-fit: cover;
 }
 
 /* SHOW MENU ON CHECK */
@@ -190,7 +203,8 @@ body {
 #products {
   text-align: center;
   padding: 20px;
-  color: #564646;
+  color: #353c68;
+  background-color: white;
 }
 .product-row {
   display: flex;
@@ -200,14 +214,22 @@ body {
 }
 .product-card {
   position: relative;
-  flex: 1 1 calc(16.66% - 10px); 
+  flex: 1 1 calc(16.66% - 10px);
   box-sizing: border-box;
+  transition: transform 0.3s ease;
 }
 .product-card img {
   width: 100%;
   height: auto;
   display: block;
   border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+.product-card:hover {
+  transform: scale(1.03);
+}
+.product-card:hover img {
+  transform: scale(1.05);
 }
 
 /* View Details Button */
@@ -216,7 +238,7 @@ body {
   bottom: 10px;
   left: 50%;
   transform: translateX(-50%);
-  background: #82627e;
+  background: #353c68;
   color: white;
   padding: 6px 10px;
   text-decoration: none;
@@ -227,7 +249,7 @@ body {
 }
 
 .view-btn:hover {
-  background-color: #5a3652;
+  background-color: #888b9d;
 }
 
 @media screen and (max-width: 767px) {
@@ -241,66 +263,86 @@ body {
     flex: 1 1 100%;
   }
 }
-
-/* CONTACT FOOTER*/
-body {
-  background-color: rgb(199, 187, 209);
-  margin: 0;
-  font-family: Arial, sans-serif;
-  min-height: 100vh;
+/* CONTACT */
+.bg-brand {
+  background-color: #6b7091;
 }
-#contact-header {
-  text-align: center;
-  background-color: #82627e;
-  color: white;
-  padding: 20px;
+.btn-primary {
+  background-color: #6b7091;
+  border-color: #6b7091;
 }
-
-footer a {
-  color: #170114;
-  text-decoration: none;
-  background-color: #eee;
+.btn-primary:hover {
+  background-color: #5a607b;
+  border-color: #5a607b;
 }
-
-footer a:hover {
-  text-decoration: underline;
+.shadow-sm {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
-
-#questions {
-  margin: 20px auto;
-  padding: 10px;
-  border: 1px solid #000;
-  background: #f9f9f9;
-  width: 100%;
-}
-
-#contact-options {
-  display: flex;
-  justify-content: space-around;
-  flex-wrap: wrap;
-}
-
-.contact-form,
-.live-chat {
-  height: 500px;
-  border: 1px solid #000;
-  width: 48%;
-  padding: 10px;
-  margin: 0px 0px 20px 10px;
-  background: #f1f1f1;
-}
-
-.button {
-  background: #82627e;
-  color: white;
-  padding: 10px 20px;
-  border: none;
-}
-
 /* FOOTER */
 footer {
-  background: #82627e;
+  max-height: 250px;
+  background: #6b7091;
   color: white;
   text-align: center;
   padding: 20px;
+}
+footer a {
+  color: white;
+  text-decoration: none;
+  background-color: #4a4e69;
+  padding: 5px 5px;
+  margin: 5px 0px;
+  display: inline-block;
+}
+
+/*product details page*/
+.product-page {
+  padding: 30px 20px;
+}
+
+.product-page .row {
+  align-items: start;
+}
+
+.product-page .product-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.product-page .back-btn {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.product-page .cart-btn {
+  background-color: #353c68;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-page .cart-btn:hover {
+  background-color: #555880;
+}
+
+@media screen and (max-width: 767px) {
+  .product-page .row {
+    flex-direction: column;
+  }
+  .product-page .product-image {
+    margin-bottom: 15px;
+    max-width: 100%;
+  }
+  .product-page .back-btn {
+    margin-top: 10px;
+  }
 }
